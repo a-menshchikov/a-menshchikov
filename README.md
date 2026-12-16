@@ -19,7 +19,7 @@ My name is Alexander. I'm a software engineer, architect and FOSS enthusiast.
 
 ### 👷 Check out what I'm currently working on
 
-- [nbgrp/auditor](https://github.com/nbgrp/auditor) - Simple and useful dockerized GrumPHP-based php code analyzer (today)
+- [nbgrp/auditor](https://github.com/nbgrp/auditor) - Simple and useful dockerized GrumPHP-based php code analyzer (1 day ago)
 - [nbgrp/pkg](https://github.com/nbgrp/pkg) - Useful go modules (1 day ago)
 - [nbgrp/onelogin-saml-bundle](https://github.com/nbgrp/onelogin-saml-bundle) - OneLogin SAML Symfony Bundle (1 year ago)
 
@@ -28,14 +28,13 @@ My name is Alexander. I'm a software engineer, architect and FOSS enthusiast.
 ### 🔭 Latest releases I've contributed to
 
 - [nbgrp/auditor](https://github.com/nbgrp/auditor) ([v0.33.0](https://github.com/nbgrp/auditor/releases/tag/v0.33.0), 1 month ago) - Simple and useful dockerized GrumPHP-based php code analyzer
-- [nbgrp/onelogin-saml-bundle](https://github.com/nbgrp/onelogin-saml-bundle) ([v3.0.0](https://github.com/nbgrp/onelogin-saml-bundle/releases/tag/v3.0.0), 1 year ago) - OneLogin SAML Symfony Bundle
 
 ---
 
 ### 🔨 My recent Pull Requests
 
 - [Synchronize the access to the trie](https://github.com/nbgrp/pkg/pull/15) on [nbgrp/pkg](https://github.com/nbgrp/pkg) (2 weeks ago)
-- [Unified golangci config &#43; closer minimal refactoring](https://github.com/nbgrp/pkg/pull/14) on [nbgrp/pkg](https://github.com/nbgrp/pkg) (4 weeks ago)
+- [Unified golangci config &#43; closer minimal refactoring](https://github.com/nbgrp/pkg/pull/14) on [nbgrp/pkg](https://github.com/nbgrp/pkg) (1 month ago)
 - [Keep the leading and the trailing separators as they are](https://github.com/nbgrp/pkg/pull/13) on [nbgrp/pkg](https://github.com/nbgrp/pkg) (1 month ago)
 - [Add the context-aware log level](https://github.com/nbgrp/pkg/pull/12) on [nbgrp/pkg](https://github.com/nbgrp/pkg) (1 month ago)
 - [Fall back to the default logger when the context carries a nil logger](https://github.com/nbgrp/pkg/pull/11) on [nbgrp/pkg](https://github.com/nbgrp/pkg) (1 month ago)
